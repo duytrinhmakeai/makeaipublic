@@ -4,37 +4,37 @@
   "components": {
     "microsoft365": {
       "version": "1.0.9",
-      "url": "https://github.com/duytrinhmakeai/cofficeai.makeai.vn/releases/download/v1.0.9/bundled-ms365.zip",
+      "url": "https://github.com/duytrinhmakeai/makeaipublic/releases/download/coffice-components-1.0.9/bundled-ms365.zip",
       "sha256": "e6f8f0efbccfcc52894764fc83d1da921ff95cf25e2c811927d6bdbbfdce94bd",
       "size": 1240181
     },
     "webAutomation": {
       "version": "1.0.9",
-      "url": "https://github.com/duytrinhmakeai/cofficeai.makeai.vn/releases/download/v1.0.9/bundled-playwright-mcp.zip",
+      "url": "https://github.com/duytrinhmakeai/makeaipublic/releases/download/coffice-components-1.0.9/bundled-playwright-mcp.zip",
       "sha256": "a65ee468d5a36b750aab81c7f5dcc4a6693cf6aeeebd42b8a23500eba1b25e47",
       "size": 3736439
     },
     "zalo": {
       "version": "1.0.9",
-      "url": "https://github.com/duytrinhmakeai/cofficeai.makeai.vn/releases/download/v1.0.9/bundled-zalouser.zip",
+      "url": "https://github.com/duytrinhmakeai/makeaipublic/releases/download/coffice-components-1.0.9/bundled-zalouser.zip",
       "sha256": "dc8f5693682aa3a8eba4c40cff0a3f4447e9d7bcdaffab486de012cb2daf5d1c",
       "size": 1577660
     },
     "officecli": {
       "version": "1.0.9",
-      "url": "https://github.com/duytrinhmakeai/cofficeai.makeai.vn/releases/download/v1.0.9/bundled-officecli.zip",
+      "url": "https://github.com/duytrinhmakeai/makeaipublic/releases/download/coffice-components-1.0.9/bundled-officecli.zip",
       "sha256": "c942a987d9fb80de1545c1390fa191496930dcf71a3c6a7bead90bdb8ebb1cba",
       "size": 12566252
     },
     "ffmpeg": {
       "version": "1.0.9",
-      "url": "https://github.com/duytrinhmakeai/cofficeai.makeai.vn/releases/download/v1.0.9/bundled-ffmpeg.zip",
+      "url": "https://github.com/duytrinhmakeai/makeaipublic/releases/download/coffice-components-1.0.9/bundled-ffmpeg.zip",
       "sha256": "300cd30116b3fa68ac107dd8775323c879244913994016c3472e611035fb9c19",
       "size": 57940705
     },
     "computerUse": {
       "version": "1.0.9",
-      "url": "https://github.com/duytrinhmakeai/cofficeai.makeai.vn/releases/download/v1.0.9/bundled-windows-mcp.zip",
+      "url": "https://github.com/duytrinhmakeai/makeaipublic/releases/download/coffice-components-1.0.9/bundled-windows-mcp.zip",
       "sha256": "b92dc12646c515fdd297a2e4e4316c460814f8b3d6f43f719c2015e8c03772e6",
       "size": 72221629
     }
